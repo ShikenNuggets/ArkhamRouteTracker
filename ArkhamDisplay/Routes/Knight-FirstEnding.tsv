@@ -1,6 +1,6 @@
 Name	Type	SaveFileId	Alternate ID	Metadata	Image	Video
 Visit Gordon	Main Story	Ch1b_CityZ_Met_Gordon				
-Critical Strikes Upgrade	Upgrades	Unlocked_CriticalStrikes				
+			
 Tank Head Shot Upgrade	Upgrades	Unlocked_BmblHeavyCannonHeadShot				
 Even the Odds	Main Story	Ch1b_CityZ_Suspicious_Vehicle_Driver_Interrogated				
 Breakable Shield (Bleake, Dixon Dock)	Breakable Objects	PickedUp_CityZ_MilitiaShield_2				
@@ -13,6 +13,7 @@ Clock Tower (Main Story)	Main Story	Ch1c2_Clocktower_C1_Meet_Oracle_Cine_Complet
 Panessa Antenna (Main Story)	Main Story	Ch2_CityZ_10_Batman_On_Movie_Studios				
 Power Antenna (Main Story)	Main Story	Ch2_CityZ_10_Powering_Up_Antenna_01_Complete				
 2nd Antenna (Main Story)	Main Story	Ch2_CityZ_18_Second_Antenna_Activated				
+Critical Strikes Upgrade	Upgrades	Unlocked_CriticalStrikes	
 Ace Chemicals (Main Story)	Main Story	ACE_Ch3_BridgeDestroyed				
 Escort Gordon to Clock Tower (Main Story)	Main Story	Ch3a_CityZ_Protect_Gordon_Chase_Started				
 Lady of Gotham Riddle	Riddles	PickedUp_CityZ_Riddler_22				
