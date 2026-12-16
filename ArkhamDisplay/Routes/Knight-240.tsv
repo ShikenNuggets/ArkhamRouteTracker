@@ -1,19 +1,17 @@
 Name	Type	SaveFileId	Alternate ID	Metadata	Image
-Visit Gordon	Main Story	Ch1b_CityZ_Met_Gordon 			
-Pyg (Bleake, South Failure; Arm Chest Knee)	Pyg	SS_Pyg_Victim1Done			https://static.gosunoob.com/img/1/2015/07/The_Perfect_Crime_Batman_Arkham_Knight_1-1024x576.jpg
-Critical Strikes Upgrade	Upgrades	Unlocked_CriticalStrikes 			
+Visit Gordon	Main Story	Ch1b_CityZ_Met_Gordon 				
 Even the Odds	Main Story	Ch1b_CityZ_Suspicious_Vehicle_Driver_Interrogated 			
 Ivy	Main Story	Ch1bc_CityZ_Light_Tank_Reinforcements_Destroyed 			
 Breakable Shield (Bleake, NW Skyway)	Breakable Objects	PickedUp_CityZ_MilitiaShield_3			https://static.gosunoob.com/img/1/2015/06/bleake-island-militia-shields-1024x576.jpg
 Breakable Shield (Bleake, Dixon Dock)	Breakable Objects	PickedUp_CityZ_MilitiaShield_2			https://static.gosunoob.com/img/1/2015/06/bak-bleake-island-militia-shields-1024x576.jpg
 Diagnostics	Main Story	Ch1_CityZ_Battle_Mode_Tutorial_Complete 			
 Firemen (Bleake Island, Dixon Docks)	Firemen	SS_FireCrew_0_Rescued 			https://static.gosunoob.com/img/1/2015/07/Bleake_Island_Missing_Firefighter_Batman_Arkham_Knight-1024x576.jpg
+Critical Strikes Upgrade	Upgrades	Unlocked_CriticalStrikes 		
 Riddler Trophy (Bleake Island, Shipping Container)	Riddler Trophies	PickedUp_CityZ_Pickup_32			https://static.gosunoob.com/img/1/2015/06/batman-arkham-knight-bleake-island-riddler-trophies-1024x576.jpg
 Breakable Shield (Bleake Island, Right Before Panessa Fight)	Breakable Objects	PickedUp_CityZ_MilitiaShield_1 			https://static.gosunoob.com/img/1/2015/06/arkham-knight-destructibles-locations-1024x576.jpg
 PanessaTankFight	Main Story	Ch1b_CityZ_All_Light_Tanks_Destroyed 			
 Breakable Shield (Bleake Island, PanessaGate)	Breakable Objects	PickedUp_CityZ_MilitiaShield_10 			https://static.gosunoob.com/img/1/2015/06/arkham-knight-destructibles-bleake-island-1024x576.jpg
 Riddler Trophy (Bleake, House Bridge Panessa)	Riddler Trophies	PickedUp_CityZ_Pickup_38 			https://static.gosunoob.com/img/1/2015/06/bak-riddler-trophy-merchant-bridge-1024x576.jpg
-Pyg (Bleake, MerchantBridge; Ear Abdomen Hip)	Pyg	SS_Pyg_Victim2Done			https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_The_Perfect_Crime_Bleake_Island_1-1024x576.jpg
 Breakable Shield (Bleake Island, NEBridgePanessa)	Breakable Objects	PickedUp_CityZ_MilitiaShield_12 			https://static.gosunoob.com/img/1/2015/06/militia-shields-locations-bleake-island-gotham-1024x576.jpg
 Riddler Trophy (Bleake, Kord building Near GCPD)	Riddler Trophies	PickedUp_CityZ_Pickup_26 			https://static.gosunoob.com/img/1/2015/06/kord-riddler-trophy-arkham-knight-1024x576.jpg
 IvyToGCPD	Main Story	Ch1bc_CityZ_Gordon_Ivy_Convo_done 			
@@ -48,7 +46,6 @@ First Bomb (Part of main story)	Bombs	SS_CommandBeacons_CityZ_15_ChD1_Ch3456789_
 Breakable Shield (Bleake Island, SionisCrane)	Breakable Objects	PickedUp_CityZ_MilitiaShield_8 			https://static.gosunoob.com/img/1/2015/06/gotham-city-militia-shields-map-locations-1024x576.jpg
 Riddler Trophy (Miagani Island, UnderMercyBridge)	Riddler Trophies	PickedUp_CityX_Pickup_27 			https://static.gosunoob.com/img/1/2015/06/batman-arkham-knight-riddler-trophy-miagani-island-gcpd-1024x576.jpg
 Riddler Trophy (Miagani, Shoot Wall MercyBridge with Bmobile)	Riddler Trophies	PickedUp_CityX_Pickup_24 			https://static.gosunoob.com/img/1/2015/06/miagani-harbor-riddler-trophy-location-1024x576.jpg
-Pyg (Miagani, NearMercyBridge; Chest Arm Toe)	Pyg	SS_Pyg_Victim3Done 			https://static.gosunoob.com/img/1/2015/07/Miagani_Island_The_Perfect_Crime_Batman_Arkham_Knight_1-1024x576.jpg
 Riddler Orphanage 1	Riddler Mission	Orphan_A1_Intro_Robots_Done 			
 Catwoman Riddle	Riddles	PickedUp_CityX_Riddler_8 			
 Riddler Trophy (Miagani Island, OrphanageRoof)	Riddler Trophies	PickedUp_CityX_Pickup_37 			https://static.gosunoob.com/img/1/2015/06/batman-arkham-knight-riddler-trophy-miagani-island-1024x576.jpg
@@ -288,7 +285,6 @@ Riddler Trophy (Founders, North West Winch Fly)	Riddler Trophies	PickedUp_CityY_
 Tank Emergency Energy Upgrade	Upgrades	Unlocked_BmblGeneratorShielding1			
 Tank Energy Storage Protection Upgrade	Upgrades	Unlocked_BmblGeneratorShielding2			
 Bomb (Founders, North Underground Tunnel Near Pyg)	Bombs	SS_CommandBeacons_CityY_04_ChD1ab_Ch3456789.RCommandBeacon_1_destroyed 			https://static.gosunoob.com/img/1/2015/07/founders-island-side-mission-landmine-1024x576.jpg
-Pyg (Founders, North; Thigh Shoulder Hand)	Pyg	SS_Pyg_Victim6Done			https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_The_Perfect_Crime_Body_Founders_Island_1-1024x576.jpg
 Breakable Shield (Founders, TunnelEntrance LexCorp)	Breakable Objects	PickedUp_CityY_MilitiaShield_7			https://resource.supercheats.com/library/300w/batman-arkham-knight/BO_Founders3B.jpg
 Breakable Shield (Founders, Underground Wayne Plaza)	Breakable Objects	PickedUp_CityY_MilitiaShield_8			https://resource.supercheats.com/library/300w/batman-arkham-knight/BO_Founders6B.jpg
 Riddler Trophy (Founders, NorthWest-most area)	Riddler Trophies	PickedUp_CityY_Pickup_26 			https://static.gosunoob.com/img/1/2015/06/founders-island-riddler-trophy-train-yard-1024x576.jpg
@@ -298,7 +294,6 @@ Firemen (Founders, Northwest-most area)	Firemen	SS_FireCrew_3_Rescued			https://
 Bomb (Founders, Urbarail Middle)	Bombs	SS_CommandBeacons_CityY_08_ChD1ab_Ch3456789.RCommandBeacon_1_destroyed     			https://static.gosunoob.com/img/1/2015/07/founders-island-explosive-device-1024x576.jpg
 Riddler Trophy (Founders, Divinity Church Robots)	Riddler Trophies	PickedUp_CityY_Pickup_13 			https://static.gosunoob.com/img/1/2015/06/arkham-knight-founders-island-puzzle-trophy-robots-1024x576.jpg
 Church Riddle	Riddles	PickedUp_CityY_Riddler_3 			https://static.gosunoob.com/img/1/2015/06/founders-island-azrael-riddle-1024x576.jpg
-Pyg (Founders, EastNearWater; leg abdomen skull)	Pyg	SS_Pyg_Victim5Done 			https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Unidentified_Body_The_Perfect_Crime_1-1024x576.jpg
 Watchtower (Founders, Continue Near Dock)	Watchtower	SS_Watchtowers_CityY_15_ChX1_Ch3456789_LOD1.RRadarTower_1_destroyed 			https://static.gosunoob.com/img/1/2015/07/dock-militia-watchtower-founders-island-1024x576.jpg
 Riddler Trophy (Founders, Near Upper Miagani Bridge)	Riddler Trophies	PickedUp_CityY_Pickup_9 			https://static.gosunoob.com/img/1/2015/06/riddler-trophy-broken-bridge-founders-island-1024x576.jpg
 Cloudless	Main Story	Ch7a_Stagg_A1_Return_To_Batmobile 			
@@ -356,7 +351,6 @@ Riddler Trophy (Miagani, Past Ferris Wheel)	Riddler Trophies	PickedUp_CityX_Pick
 Freeze Start	Freeze	DLC_Freeze_Boat_Predator_Complete			
 Riddler Orphanage 4 (Look at linked image)	Riddler Mission	Orphan_09_Complete 			https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Advanced_Deathtraps_Riddlers_Revenge-1024x576.jpg
 Riddler Bomb (Miagani, Near Orphanage)	Riddler Bomb	PickedUp_CityX_Bomb_16 			https://static.gosunoob.com/img/1/2015/07/Miagani_Island_Riddler_Victim_Batman_Arkham_Knight_1-1024x576.jpg
-Pyg (Miagani, NearFoundersIsland; Torso Eye Arm)	Pyg	SS_Pyg_Victim4Done 			https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Mutilated_Body_Miagani_Island_1-1024x576.jpg
 Watchtower (Miagani, Near Bridge By Orphanage)	Watchtower	SS_Watchtowers_CityX_28_ChX1_Ch56789_LOD1.RRadarTower_12_destroyed 			https://static.gosunoob.com/img/1/2015/07/miagani-island-militia-watchtower-1024x576.jpg
 Riddler Trophy (Miagani, Under UpperFoundersBridge)	Riddler Trophies	PickedUp_CityX_Pickup_8 			https://static.gosunoob.com/img/1/2015/06/arkham-knight-miagani-island-puzzle-trophy-solution-1024x576.jpg
 Riddler Trophy (Miagani, Top Of Hospital Race)	Riddler Trophies	PickedUp_CityX_Pickup_17 			https://static.gosunoob.com/img/1/2015/06/miagani-island-time-trial-hospital-1024x576.jpg
@@ -532,7 +526,6 @@ Sabotoge Optic Deflection	Upgrades	Unlocked_DisruptorSabInvis
 Shockwave Attack	Upgrades	Unlocked_Shockwave			
 Glide Boost Attack	Upgrades	Unlocked_GlideBoostAttack			
 Visit Gordon	Main Story	Ch1b_CityZ_Met_Gordon 		NG+	
-Pyg (Bleake, South Failure; Arm Chest Knee)	Pyg	SS_Pyg_Victim1Done		NG+	https://static.gosunoob.com/img/1/2015/07/The_Perfect_Crime_Batman_Arkham_Knight_1-1024x576.jpg
 Even the Odds	Main Story	Ch1b_CityZ_Suspicious_Vehicle_Driver_Interrogated 		NG+	
 Ivy	Main Story	Ch1bc_CityZ_Light_Tank_Reinforcements_Destroyed 		NG+	
 Firemen (Bleake Island, Dixon Docks)	Firemen	SS_FireCrew_0_Rescued 		NG+	https://static.gosunoob.com/img/1/2015/07/Bleake_Island_Missing_Firefighter_Batman_Arkham_Knight-1024x576.jpg
@@ -550,7 +543,6 @@ Firemen (Bleake Island, PierNearClockTower)	Firemen	SS_FireCrew_13_Rescued 		NG+
 Escort Gordon to Clock Tower (Main Story)	Main Story	Ch3a_CityZ_Protect_Gordon_Chase_Started     		NG+	
 Track Oracle (Main Story)	Main Story	Ch3b_TireTrailActive 		NG+	
 First Bomb (Part of main story)	Bombs	SS_CommandBeacons_CityZ_15_ChD1_Ch3456789_LOD1.RCommandBeacon_1_destroyed 		NG+	
-Pyg (Miagani, NearMercyBridge; Chest Arm Toe)	Pyg	SS_Pyg_Victim3Done 		NG+	https://static.gosunoob.com/img/1/2015/07/Miagani_Island_The_Perfect_Crime_Batman_Arkham_Knight_1-1024x576.jpg
 Riddler Orphanage 1	Riddler Mission	Orphan_A1_Intro_Robots_Done 		NG+	
 Firemen (Miagani Island, Gotham Herald)	Firemen	SS_FireCrew_5_Rescued 		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Missing_Firefighter_Miagani_Island-1024x576.jpg
 Investigate Oracle Crash	Main Story	Ch3_CityX_08_APC_Forensics_Complete		NG+	
@@ -577,7 +569,6 @@ Mad Hatter Victim [Lady Gotham After First Cobra Fight]	Mad Hatter	SS_DLC_MadHat
 GCPD/Ivy/Cobras	Main Story	Ch5b_CityZ_17_Heavy_Tank_Scanning_Complete 		NG+	
 Bomb (Miagani Island, Botanical Gardens Overpass)	Bombs	SS_CommandBeacons_CityX_09_ChD1ab_Ch3456789.RCommandBeacon_0_destroyed		NG+	https://static.gosunoob.com/img/1/2015/07/arkham-knight-miagani-island-landmine-1024x576.jpg
 Checkpoint (Miagani, Near Orphanage)	Checkpoints	Checkpoint_X_KDestroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Own_the_Roads_Miagani_Island_1-1024x576.jpg
-Pyg (Miagani, NearFoundersIsland; Torso Eye Arm)	Pyg	SS_Pyg_Victim4Done 		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Mutilated_Body_Miagani_Island_1-1024x576.jpg
 Watchtower (Miagani, Near Bridge By Orphanage)	Watchtower	SS_Watchtowers_CityX_28_ChX1_Ch56789_LOD1.RRadarTower_12_destroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/miagani-island-militia-watchtower-1024x576.jpg
 Riddler Orphanage 2 (B: 31452; C:13524)	Riddler Mission	Orphan_01_Complete 		NG+	
 Riddler Race 2 (Elliot Memorial Hospital 2 0)	Riddler Mission	Orphan_C8_RaceComplete 		NG+	
@@ -601,7 +592,6 @@ Bomb (Bleake, Outside Falcone Penguin Cache)	Bombs	SS_CommandBeacons_CityZ_19_Ch
 Firemen (Bleake, Dock SouthEastBleake)	Firemen	SS_FireCrew_12_Rescued 		NG+	https://static.gosunoob.com/img/1/2015/07/The_Line_of_Duty_Firefighter_Arkham_Knight_Bleake_Island_Batman-1024x576.jpg
 Firemen (Bleake, EastBleake)	Firemen	SS_FireCrew_2_Rescued 		NG+	https://static.gosunoob.com/img/1/2015/07/The_Line_of_Duty_Firefighter_Bleake_Island_Batman_Arkham_Knight-1024x576.jpg
 Killer Croc	Killer Croc	KillerCroc_FirstFight_Done		NG+	
-Pyg (Bleake, MerchantBridge; Ear Abdomen Hip)	Pyg	SS_Pyg_Victim2Done		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_The_Perfect_Crime_Bleake_Island_1-1024x576.jpg
 Mad Hatter Victim (Between Panessa and Merchant Bridge)	Mad Hatter	SS_DLC_MadHatter_Z20Saved		NG+	
 League of Assassins (Lazarus Pit)	League of Assassins	DLC_Ras_Lazarus_Ninjas_Defeated		NG+	
 Killer Croc Guard 1 Found (Shipping container)	Killer Croc	KillerCroc_CityGuard_02_Done		NG+	
@@ -614,7 +604,6 @@ Firemen (Founders, Winch Pulldown Wall NearStagg)	Firemen	SS_FireCrew_14_Rescued
 Checkpoint (Founders, NearBleakeBridgeAndWater)	Checkpoints	Checkpoint_Y_NDestroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Own_the_Roads_Founders_Island_2-1024x576.jpg
 Watchtower (Founders, ContinueAlongWater)	Watchtower	SS_Watchtowers_CityY_10_ChX1_Ch3456789_LOD1.RRadarTower_15_destroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/bruford-tower-militia-watchtower-1024x576.jpg
 Checkpoint (Founders, ContinueAlongWater)	Checkpoints	Checkpoint_Y_LDestroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Own_the_Roads_Founders_Island_1-1024x576.jpg
-Pyg (Founders, EastNearWater; leg abdomen skull)	Pyg	SS_Pyg_Victim5Done 		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Unidentified_Body_The_Perfect_Crime_1-1024x576.jpg
 Watchtower (Founders, Continue Near Dock)	Watchtower	SS_Watchtowers_CityY_15_ChX1_Ch3456789_LOD1.RRadarTower_1_destroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/dock-militia-watchtower-founders-island-1024x576.jpg
 Checkpoint (Founders, AmertekNearNorthMiaganiBridge)	Checkpoints	Checkpoint_Y_PDestroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_Own_the_Roads_Founders_Island_7-1024x576.jpg
 Riddler Challenge 3 (Founders, use map 2 0)	Riddler Mission	Orphan_C4_ReturnedPostCompletion 		NG+	
@@ -631,7 +620,6 @@ Riddler Trophy (Panessa, BeforeChristinaRoom)	Riddler Trophies	PickedUp_Film_Pic
 Batmobile Upgrade/Trigger Hush	Main Story	SS_Hush_WayneTower		NG+	
 Penguin 2	Penguin	PenguinCache_C3_Thugs_Done 		NG+	
 Bomb (Founders, North Underground Tunnel Near Pyg)	Bombs	SS_CommandBeacons_CityY_04_ChD1ab_Ch3456789.RCommandBeacon_1_destroyed 		NG+	https://static.gosunoob.com/img/1/2015/07/founders-island-side-mission-landmine-1024x576.jpg
-Pyg (Founders, North; Thigh Shoulder Hand)	Pyg	SS_Pyg_Victim6Done		NG+	https://static.gosunoob.com/img/1/2015/07/Batman_Arkham_Knight_The_Perfect_Crime_Body_Founders_Island_1-1024x576.jpg
 Firemen (Founders, Northwest-most area)	Firemen	SS_FireCrew_3_Rescued		NG+	https://static.gosunoob.com/img/1/2015/07/Founders_Island_The_Line_of_Duty_Batman_Arkham_Knight-1024x576.jpg
 Bomb (Founders, Urbarail Middle)	Bombs	SS_CommandBeacons_CityY_08_ChD1ab_Ch3456789.RCommandBeacon_1_destroyed     		NG+	https://static.gosunoob.com/img/1/2015/07/founders-island-explosive-device-1024x576.jpg
 Firemen (Founders, MiddleRaisedPlatform)	Firemen	SS_FireCrew_7_Rescued 		NG+	https://static.gosunoob.com/img/1/2015/07/Missing_Firefighter_Founders_Island_Batman_Arkham_Knight-1024x576.jpg
